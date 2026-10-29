@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @EhemAi
 - 👀 I’m interested in research and data analysis
 - 🌱 I’m currently learning Python and data science
-- 💞️ I’m looking to collaborate on finding new ways to analyze biological data. I am also interested in brainstorming different approaches to a optimizing biological methods in the sciences
+- 💞️ I’m looking to collaborate on finding new ways to analyze biological data. I am also interested in brainstorming different approaches to optimizing methods in biological sciences
 - 📫 How to reach me - Twitter/X @Ehem_Ai
 
 <!---
