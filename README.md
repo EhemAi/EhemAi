@@ -1,7 +1,8 @@
 - 👋 Hi, I’m @EhemAi
 - 👀 I’m interested in research and data analysis
-- 🌱 I’m currently learning Python and data science
-- 💞️ I’m looking to collaborate on finding new ways to analyze biological data. I am also interested in brainstorming different approaches to optimizing methods in biological sciences
+- 🌱 Python and data science
+- 💞️ I’m interested in collaborating on biological data analysis, statistical modeling, machine learning, and predictive analytics, particularly in animal health, nutrition, and infectious disease epidemiology.
+- 💞️ I’m also interested in developing software tools and automated workflows to improve experimental design, data processing, laboratory methods, and research efficiency.
 - 📫 How to reach me - Twitter/X @Ehem_Ai
 
 <!---
